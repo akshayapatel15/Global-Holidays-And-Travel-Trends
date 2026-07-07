@@ -1,0 +1,107 @@
+/* Typed text inside the input */
+div[data-baseweb="input"] input {
+    color: #000000 !important;           /* Text you type */
+    background-color: #ffffff !important; /* Input background */
+    border: 2px solid #000000 !important;
+    border-radius: 8px !important;
+    padding: 8px !important;
+}
+
+/* Placeholder text */
+div[data-baseweb="input"] input::placeholder {
+    color: #020202 !important;  /* Placeholder text */
+    opacity: 1 !important;       /* Ensure visibility */
+}
+
+/* Make Streamlit input text black */
+[data-baseweb="input"] input {
+    color: black;
+}
+
+/* Focus effect */
+div[data-baseweb="input"] input:focus {
+    border-color: #000000 !important;
+    box-shadow: 0 0 5px #000000 !important;
+}
+
+/* Button hover effect */
+div.stButton > button:hover {
+    background-color: #7fbcea !important;
+}
+
+/* Title styling */
+h1, h2, h3, h4, h5, h6 {
+    color: #000000 !important;
+    font-size: 44px !important;
+    margin-bottom: 20px !important;
+    
+}
+/* Sidebar background and text */
+/* Sidebar container */
+section[data-testid="stSidebar"] {
+    background-color: #0b2341; /* Dark blue-gray */
+}
+
+/* Sidebar text elements */
+section[data-testid="stSidebar"] * {
+    color: rgb(255, 255, 255) !important; /* Bright red text */
+}
+section[data-testid="stSidebar"] a:hover {
+    color: #a5e8af !important; /* Light green on hover */
+}
+/* Responsive padding for block container */
+.block-container {
+    padding-top: 10vh;
+}
+
+@media screen and (max-height: 700px) {
+    .block-container {
+        padding-top: 5vh;
+    }
+}
+@media screen and (min-height: 701px) {
+    .block-container {
+        padding-top: 15vh;
+    }
+}
+/* Remove default padding around main content */
+div[data-testid="stAppViewBlockContainer"] {
+    padding: 0rem 0rem 0rem 0rem !important;
+}
+
+/* Remove padding from the top of the page */
+div[data-testid="stHeader"] {
+    padding-top: 0rem !important;
+}
+
+/* Remove bottom margin */
+footer {
+    margin-bottom: 0rem !important;
+}
+
+/* Optional: stretch content to full width */
+.css-1dp5vir {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+/* Remove left padding and margin from main layout */
+.block-container {
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
+
+div[data-testid="stAppViewContainer"] {
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
+
+div[data-testid="stAppViewBlockContainer"] {
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
+.feature-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 20px rgba(255, 105, 180, 0.3), 0 6px 10px rgba(0, 0, 0, 0.2);
+    border: 1px solid #FF1493;
+    transition: all 0.3s ease-in-out;
+}
